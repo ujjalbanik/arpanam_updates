@@ -1,7 +1,7 @@
 {
   "versionCode": 1,
   "versionName": "1.0",
-  "downloadUrl": "",
-  "sha256": "",
+  "downloadUrl": "https://github.com/ujjalbanik/arpanam_updates/releases/download/v1.0/app-release.apk",
+  "sha256": "8a4e6353cd2ff6f0744476cec62819bd6f524dc6ff3f61d18a8737c7d59cbcdd",
   "releaseNotes": "Initial release"
 }
