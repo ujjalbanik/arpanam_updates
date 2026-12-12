@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "downloadUrl": "https://github.com/ujjalbanik/arpanam_updates/releases/download/v1.0/app-release.apk",
-  "sha256": "8a4e6353cd2ff6f0744476cec62819bd6f524dc6ff3f61d18a8737c7d59cbcdd",
-  "releaseNotes": "Initial release"
+  "versionCode": 2,
+  "versionName": "1.1",
+  "downloadUrl": "https://github.com/ujjalbanik/arpanam_updates/releases/download/v1.1/app-release.apk",
+  "sha256": "02918a6f01bcb19b8ca2b09305f6d7f00855ff4d100f0da9f618186c14c5dd4e",
+  "releaseNotes": "Arpanam 1.1 - Automatic update checker enabled"
 }
